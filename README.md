@@ -72,6 +72,7 @@ Multi-agent coordination, fleet management, and task orchestration.
 - [cft0808/edict](https://github.com/cft0808/edict) ? 9 specialized agents + real-time dashboard, model config, audit trails. ? 7.5K
 - [builderz-labs/mission-control](https://github.com/builderz-labs/mission-control) ? Open-source agent orchestration dashboard. Fleet, costs, workflows. ? 2.1K
 - [snarktank/antfarm](https://github.com/snarktank/antfarm) ? Build agent teams with one command. ? 2.1K
+- [aai-labs/agent-barn](https://github.com/aai-labs/agent-barn) - Open-source control plane that runs OpenClaw and Hermes on your own Kubernetes with Helm. Slack, Teams, Telegram, Discord or email front end, with every conversation, tool call, log and cost recorded.
 - [abhi1693/openclaw-mission-control](https://github.com/abhi1693/openclaw-mission-control) ? Agent orchestration dashboard. ? 1.9K
 - [alibaba/hiclaw](https://github.com/alibaba/hiclaw) ? IM-based multi-agent + human-in-the-loop. Alibaba. ? 1.5K
 - [crshdn/mission-control](https://github.com/crshdn/mission-control) ? AI Agent orchestration dashboard. ? 1.3K
